@@ -1,0 +1,3 @@
+import React from 'react'
+import ReactDOM from 'react-dom/client'
+// Klistra in hela koden från förra svaret här under...

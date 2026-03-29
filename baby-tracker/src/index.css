@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-main: #f9fafb;
+  --bg-card: #ffffff;
+  --text-main: #111827;
+  --accent: #2563eb;
+}
+
+[data-theme='dark'] {
+  --bg-main: #111827;
+  --bg-card: #1f2937;
+  --text-main: #f9fafb;
+  --accent: #60a5fa;
+}
+
+[data-theme='purple'] {
+  --bg-main: #2e1065;
+  --bg-card: #4c1d95;
+  --text-main: #f5f3ff;
+  --accent: #a78bfa;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  transition: background-color 0.3s ease;
+  @apply antialiased;
+}
+
+.card {
+  background-color: var(--bg-card);
+  @apply rounded-xl shadow-sm border border-black border-opacity-5 dark:border-white dark:border-opacity-10;
+}
+
+@media print {
+  body * { visibility: hidden; }
+  #printable-area, #printable-area * { visibility: visible; }
+  #printable-area { position: absolute; left: 0; top: 0; width: 100%; }
+}
